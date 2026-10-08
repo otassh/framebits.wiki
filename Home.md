@@ -41,6 +41,7 @@ npx @framebits/cli add aurora-text
 ## Links
 
 - Repository: https://github.com/otassh/framebits
+- Changelog: https://otassh.github.io/framebits/
 - Live catalog: `https://framebits.dev/components` _(placeholder domain)_
 - Static registry: https://framebits.dev/r/index.json
 - Issues & ideas: https://github.com/otassh/framebits/issues
